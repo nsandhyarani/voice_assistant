@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+.pytest_cache/
+
+# Virtual environment
+venv/
+env/
+
+# Local env file (contains secrets)
+.env
+
+# Editor cruft
+.vscode/
+*.pyc
